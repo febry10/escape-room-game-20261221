@@ -1,7 +1,8 @@
 # The Cartographer's Study — an escape room game
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7a5af8)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
-[![Built for make.fun](https://img.shields.io/badge/Built%20for-make.fun-7a5af8)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/febry10/escape-room-game-20261221/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/febry10/escape-room-game-20261221/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 An original escape room game, built for the [make.fun bounty "Make the best escape room game"](https://make.fun/bounty/best-escape-room-game-20261221-1600). One room, one frame, three locks — and a cartographer who left in a hurry.
