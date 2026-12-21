@@ -1,9 +1,12 @@
 # The Cartographer's Study — an escape room game
 
 [![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7a5af8)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![Built for make.fun](https://img.shields.io/badge/Built%20for-make.fun-7a5af8)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 An original escape room game, built for the [make.fun bounty "Make the best escape room game"](https://make.fun/bounty/best-escape-room-game-20261221-1600). One room, one frame, three locks — and a cartographer who left in a hurry.
+
+> **Bounty:** This game was created as an entry for the make.fun bounty **"Make the best escape room game"** — https://make.fun/bounty/best-escape-room-game-20261221-1600
 
 ## Play
 
@@ -17,7 +20,13 @@ You wake up locked in E. Marlowe's study. The door is shut, the clock has stoppe
 4. **The safe** — a rotary dial. Turn to 29, then 14, then 7 — each in its own direction (right, left, right). Turn the wrong way past a number and the tumblers reset.
 5. **The door** — the golden key inside the safe finally opens it.
 
-A hint button (top right, or `H`) is offered only once the room has stalled for a while. `Esc` closes panels, `R` restarts, arrow keys turn the dial, number keys work the keypad.
+### Controls
+
+- **Mouse** — click objects, keys, and dials in the room
+- **Keyboard** — arrow keys turn the safe dial, number keys work the keypad
+- `H` — hint (offered only once the room has stalled for a while)
+- `Esc` — close panels
+- `R` — restart the game
 
 ## The game
 
@@ -37,6 +46,11 @@ All art, sounds, names and story are original — drawn and synthesised for this
 ## Screenshots
 
 Real renders of the game's own code in headless Chrome: the room, the drawer keypad, the safe dial, and the escape.
+
+![The study](screenshots/1-room.jpg)
+![The drawer keypad](screenshots/2-keypad.jpg)
+![The safe dial](screenshots/3-dial.jpg)
+![The escape](screenshots/4-escape.jpg)
 
 ## License
 
